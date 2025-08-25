@@ -15,6 +15,8 @@
 		7AF30CB72E542D4400124AD9 /* ContentView2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF30CB62E542D4400124AD9 /* ContentView2.swift */; };
 		7AF30CBD2E5A572B00124AD9 /* ModelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF30CBC2E5A572B00124AD9 /* ModelData.swift */; };
 		7AF30CC02E5A5DAC00124AD9 /* LandmarkRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF30CBF2E5A5DAC00124AD9 /* LandmarkRow.swift */; };
+		7AF30CCA2E5BD1F800124AD9 /* LandmarkList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF30CC92E5BD1F800124AD9 /* LandmarkList.swift */; };
+		7AF30CCF2E5BD51B00124AD9 /* Detail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF30CCE2E5BD51B00124AD9 /* Detail.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -46,6 +48,8 @@
 		7AF30CB62E542D4400124AD9 /* ContentView2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView2.swift; sourceTree = "<group>"; };
 		7AF30CBC2E5A572B00124AD9 /* ModelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelData.swift; sourceTree = "<group>"; };
 		7AF30CBF2E5A5DAC00124AD9 /* LandmarkRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarkRow.swift; sourceTree = "<group>"; };
+		7AF30CC92E5BD1F800124AD9 /* LandmarkList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarkList.swift; sourceTree = "<group>"; };
+		7AF30CCE2E5BD51B00124AD9 /* Detail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Detail.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -114,6 +118,8 @@
 				7AF30CB02E542D0E00124AD9 /* CircleImage.swift */,
 				7AF30CB42E542D3300124AD9 /* MapView.swift */,
 				7AF30CBF2E5A5DAC00124AD9 /* LandmarkRow.swift */,
+				7AF30CC92E5BD1F800124AD9 /* LandmarkList.swift */,
+				7AF30CCE2E5BD51B00124AD9 /* Detail.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -282,7 +288,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				7AF30CB52E542D3300124AD9 /* MapView.swift in Sources */,
+				7AF30CCF2E5BD51B00124AD9 /* Detail.swift in Sources */,
 				7AF30CA52E5420DB00124AD9 /* Landmark.swift in Sources */,
+				7AF30CCA2E5BD1F800124AD9 /* LandmarkList.swift in Sources */,
 				7AF30CB12E542D0E00124AD9 /* CircleImage.swift in Sources */,
 				7AF30CB72E542D4400124AD9 /* ContentView2.swift in Sources */,
 				7AF30CC02E5A5DAC00124AD9 /* LandmarkRow.swift in Sources */,
